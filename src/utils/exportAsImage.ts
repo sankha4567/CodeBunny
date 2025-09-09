@@ -12,8 +12,8 @@ export default async function exportAsImage(node: HTMLElement) {
       pixelRatio: 2, // higher resolution
       backgroundColor: "white", // ensure full background is captured
       style: {
-        margin: 0,
-        padding: 0,
+        margin: "0",
+        padding: "0",
         overflow: "visible", // capture hidden content too
       },
     });

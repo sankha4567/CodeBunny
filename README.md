@@ -1,8 +1,8 @@
-# Codify
+# codeBunny
 
 ## 📖 Introduction
 
-Codify transforms your source code into stunning, shareable images with customizable themes, fonts, and backgrounds—perfect for developers and tutorials.
+codeBunny transforms your source code into stunning, shareable images with customizable themes, fonts, and backgrounds—perfect for developers and tutorials.
 
 ## 🛠️ Technologies Used
 
